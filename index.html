@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="StudyBuddy is a simple, free study planner with tasks, notes, and a focus timer.">
+  <title>StudyBuddy — Make study time count</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="StudyBuddy home"><span class="brand-mark">✦</span> StudyBuddy</a>
+    <span class="tagline">A little structure goes a long way.</span>
+  </header>
+
+  <main class="layout">
+    <section class="welcome">
+      <p class="eyebrow">YOUR STUDY SPACE</p>
+      <h1>Make room for<br><em>great things.</em></h1>
+      <p class="intro">Plan a little, focus a little, and keep moving forward.</p>
+      <div class="date" id="today"></div>
+    </section>
+
+    <section class="panel tasks-panel">
+      <div class="section-heading"><div><p class="eyebrow">STAY ON TRACK</p><h2>Today's tasks</h2></div><span class="count" id="task-count">0 tasks</span></div>
+      <form id="task-form" class="add-row">
+        <label class="sr-only" for="task-input">Add a study task</label>
+        <input id="task-input" maxlength="100" placeholder="What do you want to get done?" required>
+        <button type="submit">Add task</button>
+      </form>
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+      <p class="empty" id="task-empty">Your list is clear. Add a task to get started ✨</p>
+    </section>
+
+    <section class="panel focus-panel">
+      <p class="eyebrow">TAKE A BREATH, THEN BEGIN</p>
+      <h2>Focus timer</h2>
+      <p class="muted">A gentle 25-minute focus session.</p>
+      <div class="timer" id="timer">25:00</div>
+      <div class="timer-actions">
+        <button id="timer-toggle">Start focusing</button>
+        <button id="timer-reset" class="secondary">Reset</button>
+      </div>
+      <p class="timer-hint" id="timer-hint" aria-live="polite">You’ve got this.</p>
+    </section>
+
+    <section class="panel notes-panel">
+      <div class="section-heading"><div><p class="eyebrow">SAVE A THOUGHT</p><h2>Quick notes</h2></div><span class="saved" id="save-status">Saved on this device</span></div>
+      <label class="sr-only" for="notes">Your notes</label>
+      <textarea id="notes" placeholder="Ideas, reminders, things to look up…"></textarea>
+    </section>
+  </main>
+  <footer>Made for curious minds. <span>StudyBuddy is free and open source.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
